@@ -1,0 +1,36 @@
+{
+  "name": "Agent Stack Industrial",
+  "dataColors": [
+    "#121212",
+    "#FF602C",
+    "#6C8871",
+    "#AFAFA5",
+    "#59463F",
+    "#D6D5CD"
+  ],
+  "background": "#F0EFE9",
+  "foreground": "#121212",
+  "tableAccent": "#FF602C",
+  "textClasses": {
+    "title": {
+      "fontFace": "Arial",
+      "fontSize": 13,
+      "color": "#121212"
+    },
+    "header": {
+      "fontFace": "Arial",
+      "fontSize": 12,
+      "color": "#121212"
+    },
+    "label": {
+      "fontFace": "Arial",
+      "fontSize": 11,
+      "color": "#121212"
+    },
+    "callout": {
+      "fontFace": "Arial",
+      "fontSize": 36,
+      "color": "#121212"
+    }
+  }
+}

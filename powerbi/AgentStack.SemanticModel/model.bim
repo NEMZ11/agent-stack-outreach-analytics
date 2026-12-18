@@ -1,0 +1,258 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "discourageImplicitMeasures": true,
+    "tables": [
+      {
+        "name": "Outreach",
+        "columns": [
+          {
+            "name": "Offer",
+            "dataType": "string",
+            "sourceColumn": "Offer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Market",
+            "dataType": "string",
+            "sourceColumn": "Market",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Prospect count",
+            "dataType": "int64",
+            "sourceColumn": "Prospect count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Contact count",
+            "dataType": "int64",
+            "sourceColumn": "Contact count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Reply count",
+            "dataType": "int64",
+            "sourceColumn": "Reply count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Bounce count",
+            "dataType": "int64",
+            "sourceColumn": "Bounce count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Paid count",
+            "dataType": "int64",
+            "sourceColumn": "Paid count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Positive count",
+            "dataType": "int64",
+            "sourceColumn": "Positive count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Neutral count",
+            "dataType": "int64",
+            "sourceColumn": "Neutral count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Rejected count",
+            "dataType": "int64",
+            "sourceColumn": "Rejected count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Follow-up count",
+            "dataType": "int64",
+            "sourceColumn": "Follow-up count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Missing email count",
+            "dataType": "int64",
+            "sourceColumn": "Missing email count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Eligibility unapproved count",
+            "dataType": "int64",
+            "sourceColumn": "Eligibility unapproved count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Missing duplicate check count",
+            "dataType": "int64",
+            "sourceColumn": "Missing duplicate check count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Excluded count",
+            "dataType": "int64",
+            "sourceColumn": "Excluded count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Evidence count",
+            "dataType": "int64",
+            "sourceColumn": "Evidence count",
+            "summarizeBy": "sum"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Prospects",
+            "expression": "SUM(Outreach[Prospect count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Contacts",
+            "expression": "SUM(Outreach[Contact count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Replies",
+            "expression": "SUM(Outreach[Reply count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Bounces",
+            "expression": "SUM(Outreach[Bounce count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Reply rate",
+            "expression": "DIVIDE([Replies], [Contacts])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Bounce rate",
+            "expression": "DIVIDE([Bounces], [Contacts])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Contact rate",
+            "expression": "DIVIDE([Contacts], [Prospects])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Not contacted",
+            "expression": "[Prospects] - [Contacts]",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Sent, no outcome",
+            "expression": "[Contacts] - [Replies] - [Bounces]",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "No known bounce",
+            "expression": "[Contacts] - [Bounces]",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Paid conversions",
+            "expression": "SUM(Outreach[Paid count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Positive replies",
+            "expression": "SUM(Outreach[Positive count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Neutral replies",
+            "expression": "SUM(Outreach[Neutral count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Rejected replies",
+            "expression": "SUM(Outreach[Rejected count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Follow-ups",
+            "expression": "SUM(Outreach[Follow-up count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Missing email",
+            "expression": "SUM(Outreach[Missing email count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Send evidence",
+            "expression": "SUM(Outreach[Evidence count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Eligibility not approved",
+            "expression": "SUM(Outreach[Eligibility unapproved count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Missing duplicate check",
+            "expression": "SUM(Outreach[Missing duplicate check count])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Excluded from target",
+            "expression": "SUM(Outreach[Excluded count])",
+            "formatString": "#,##0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Outreach",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"Offer\", \"Market\", \"Prospect count\", \"Contact count\", \"Reply count\", \"Bounce count\", \"Paid count\", \"Positive count\", \"Neutral count\", \"Rejected count\", \"Follow-up count\", \"Missing email count\", \"Eligibility unapproved count\", \"Missing duplicate check count\", \"Excluded count\", \"Evidence count\"}, {",
+                "        {\"Real Estate AI Launchpad\", \"United States\", 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0},",
+                "        {\"Property Marketing Pack\", \"Poland\", 7, 2, 0, 0, 0, 0, 0, 0, 0, 1, 7, 0, 2, 2},",
+                "        {\"Content repurposing\", \"United States\", 16, 14, 2, 0, 0, 1, 1, 0, 3, 0, 15, 0, 0, 14},",
+                "        {\"Content repurposing\", \"Mixed / unverified\", 31, 26, 0, 2, 0, 0, 0, 0, 0, 1, 31, 1, 0, 26},",
+                "        {\"Property Marketing Pack\", \"United States\", 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0},",
+                "        {\"Content repurposing\", \"United Kingdom\", 24, 24, 2, 2, 0, 0, 1, 1, 0, 0, 23, 0, 0, 24},",
+                "        {\"Property Marketing Pack\", \"Germany\", 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Philippines\", 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2},",
+                "        {\"Content repurposing\", \"Latvia\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Finland\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Canada\", 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2},",
+                "        {\"Content repurposing\", \"Belgium\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Netherlands\", 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2},",
+                "        {\"Content repurposing\", \"United Arab Emirates\", 21, 15, 2, 2, 0, 0, 2, 0, 0, 6, 21, 6, 0, 15},",
+                "        {\"Content repurposing\", \"Oman\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Property Marketing Pack\", \"United Arab Emirates\", 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 3},",
+                "        {\"Content repurposing\", \"Bahrain\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Kuwait\", 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Singapore\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"India\", 6, 6, 0, 3, 0, 0, 0, 0, 0, 0, 6, 0, 0, 6},",
+                "        {\"Content repurposing\", \"Hong Kong\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Germany\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1},",
+                "        {\"Content repurposing\", \"Argentina\", 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Offer\", type text}, {\"Market\", type text}, {\"Prospect count\", Int64.Type}, {\"Contact count\", Int64.Type}, {\"Reply count\", Int64.Type}, {\"Bounce count\", Int64.Type}, {\"Paid count\", Int64.Type}, {\"Positive count\", Int64.Type}, {\"Neutral count\", Int64.Type}, {\"Rejected count\", Int64.Type}, {\"Follow-up count\", Int64.Type}, {\"Missing email count\", Int64.Type}, {\"Eligibility unapproved count\", Int64.Type}, {\"Missing duplicate check count\", Int64.Type}, {\"Excluded count\", Int64.Type}, {\"Evidence count\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

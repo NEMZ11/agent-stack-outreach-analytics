@@ -22,9 +22,9 @@ Seven replies comprised one positive, five neutral/question and one rejection. N
 
 ## Explore the project
 
-- **[Interactive dashboard](dashboard.html)** — download the HTML document and open it locally; all filters and charts use the included aggregate data.
-- **[Power BI project](powerbi/AgentStack.pbip)** — clone/download the entire repository and open in Power BI Desktop for offer and market filtering, KPI cards and drill-down views.
-- **[Colab / Python notebook](notebooks/outreach_analysis.ipynb)** — reproduce data validation, SQL queries, visual summaries and interpretation.
+- **[Interactive dashboard](index.html)** — download the HTML document and open it locally; all filters and charts use the included aggregate data.
+- **[Power BI project](powerbi/AgentStack.pbip)** — clone/download the entire repository and open in Power BI Desktop for offer and market filtering, KPI cards and cross-filtered views.
+- **[Colab / Python notebook](notebooks/outreach_analysis.ipynb)** — reproduce data validation, SQL queries, visual summaries and interpretation. [Open in Google Colab](https://colab.research.google.com/github/NEMZ11/agent-stack-outreach-analytics/blob/main/notebooks/outreach_analysis.ipynb).
 - **[SQL queries](sql/)** — grouped and overall KPIs using SQLite.
 - **[Public data](data/outreach_aggregate.csv)** — 23 offer/market groups, not prospect-level records.
 - **[Privacy-preserving preparation script](src/prepare_aggregate.py)** — normalize labels, check duplicates and aggregate the private tracker; the original tracker is intentionally not included.

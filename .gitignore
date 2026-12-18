@@ -1,0 +1,9 @@
+private/
+raw/
+input/
+**/.pbi/
+*.pbix
+.ipynb_checkpoints/
+__pycache__/
+*.sqlite
+*.db

@@ -1,0 +1,59 @@
+Prospects = SUM(Outreach[Prospect count])
+// Format: #,##0
+
+Contacts = SUM(Outreach[Contact count])
+// Format: #,##0
+
+Replies = SUM(Outreach[Reply count])
+// Format: #,##0
+
+Bounces = SUM(Outreach[Bounce count])
+// Format: #,##0
+
+Reply rate = DIVIDE([Replies], [Contacts])
+// Format: 0.0%
+
+Bounce rate = DIVIDE([Bounces], [Contacts])
+// Format: 0.0%
+
+Contact rate = DIVIDE([Contacts], [Prospects])
+// Format: 0.0%
+
+Not contacted = [Prospects] - [Contacts]
+// Format: #,##0
+
+Sent, no outcome = [Contacts] - [Replies] - [Bounces]
+// Format: #,##0
+
+No known bounce = [Contacts] - [Bounces]
+// Format: #,##0
+
+Paid conversions = SUM(Outreach[Paid count])
+// Format: #,##0
+
+Positive replies = SUM(Outreach[Positive count])
+// Format: #,##0
+
+Neutral replies = SUM(Outreach[Neutral count])
+// Format: #,##0
+
+Rejected replies = SUM(Outreach[Rejected count])
+// Format: #,##0
+
+Follow-ups = SUM(Outreach[Follow-up count])
+// Format: #,##0
+
+Missing email = SUM(Outreach[Missing email count])
+// Format: #,##0
+
+Send evidence = SUM(Outreach[Evidence count])
+// Format: #,##0
+
+Eligibility not approved = SUM(Outreach[Eligibility unapproved count])
+// Format: #,##0
+
+Missing duplicate check = SUM(Outreach[Missing duplicate check count])
+// Format: #,##0
+
+Excluded from target = SUM(Outreach[Excluded count])
+// Format: #,##0

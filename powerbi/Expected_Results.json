@@ -1,0 +1,29 @@
+{
+  "All": {
+    "Prospects": 134,
+    "Contacts": 107,
+    "Replies": 7,
+    "Bounces": 10,
+    "Reply rate": 0.06542056074766354,
+    "Bounce rate": 0.09345794392523364
+  },
+  "Content repurposing": {
+    "Prospects": 114,
+    "Contacts": 101,
+    "Replies": 7,
+    "Bounces": 9
+  },
+  "Property Marketing Pack": {
+    "Prospects": 12,
+    "Contacts": 6,
+    "Replies": 0,
+    "Bounces": 1
+  },
+  "Real Estate AI Launchpad": {
+    "Prospects": 8,
+    "Contacts": 0,
+    "Replies": 0,
+    "Bounces": 0,
+    "Reply rate": null
+  }
+}
